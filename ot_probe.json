@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-24T21:03",
+ "checked_at": "2026-11-25T20:26",
  "zonal_ladder": [
   {
    "ymd": "20250501",
@@ -21,8 +21,8 @@
   },
   {
    "ymd": "20250801",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
@@ -33,14 +33,14 @@
   },
   {
    "ymd": "20251001",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
    "ymd": "20251101",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
@@ -161,37 +161,37 @@
    },
    "ZonalPrice": {
     "n": 24,
-    "min": 37.9,
-    "max": 220.98,
-    "mean": 97.425,
+    "min": 37.41,
+    "max": 126.13,
+    "mean": 77.421,
     "sample": [
-     42.56,
-     41.55,
-     37.9,
-     37.93,
-     43.19,
-     49.22
+     45.35,
+     42.87,
+     38.5,
+     38.32,
+     37.41,
+     48.58
     ]
    },
    "LossPriceCapped": {
     "n": 24,
-    "min": -1.5,
-    "max": 0.31,
-    "mean": -0.458,
+    "min": -1.14,
+    "max": 0.29,
+    "mean": -0.304,
     "sample": [
-     0.22,
-     0.31,
+     0.21,
+     0.26,
+     0.27,
      0.29,
-     0.31,
-     0.25,
-     0.15
+     0.24,
+     0.24
     ]
    },
    "CongestionPriceCapped": {
     "n": 24,
-    "min": -0.03,
-    "max": 0.0,
-    "mean": -0.004,
+    "min": -0.78,
+    "max": 3.38,
+    "mean": 0.153,
     "sample": [
      0.0,
      0.0,
@@ -202,7 +202,7 @@
     ]
    }
   },
-  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<?xml-stylesheet type=\"text/xsl\" href=\"https://reports-public.ieso.ca/docrefs/stylesheet/DAHourlyOntarioZonalPrice_HTML_t1-1.xsl\" ?>\n<Document docID=\"DAHourlyOntarioZonalPrice\" xmlns=\"http://www.ieso.ca/schema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.ieso.ca/schema https://reports-public.ieso.ca/docrefs/schema/DAHourlyOntarioZonalPrice_r1.xsd\">\n<DocHeader>\n<DocTitle>Day Ahead Hourly Ontario Zonal Energy Price Report</DocTitle>\n<DocRevision>1</DocRevision>\n<DocConfidentiality>\n<DocConfClass>PUB</DocConfClass>\n</DocConfidentiality>\n<CreatedAt>2026-08-31T12:31:15</CreatedAt>\n</DocHeader>\n<DocBody>\n<DeliveryDate>"
+  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<?xml-stylesheet type=\"text/xsl\" href=\"https://reports-public.ieso.ca/docrefs/stylesheet/DAHourlyOntarioZonalPrice_HTML_t1-1.xsl\" ?>\n<Document docID=\"DAHourlyOntarioZonalPrice\" xmlns=\"http://www.ieso.ca/schema\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.ieso.ca/schema https://reports-public.ieso.ca/docrefs/schema/DAHourlyOntarioZonalPrice_r1.xsd\">\n<DocHeader>\n<DocTitle>Day Ahead Hourly Ontario Zonal Energy Price Report</DocTitle>\n<DocRevision>1</DocRevision>\n<DocConfidentiality>\n<DocConfClass>PUB</DocConfClass>\n</DocConfidentiality>\n<CreatedAt>2026-09-01T12:31:16</CreatedAt>\n</DocHeader>\n<DocBody>\n<DeliveryDate>"
  },
  "zonal_xsd": {
   "url": "https://reports-public.ieso.ca/docrefs/schema/DAHourlyOntarioZonalPrice_r1.xsd",
@@ -254,7 +254,7 @@
   "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!-- Day-Ahead Hourly Ontario Zonal Energy Price Report XML Schema -->\n<xs:schema targetNamespace=\"http://www.ieso.ca/schema\" elementFormDefault=\"qualified\" xmlns=\"http://www.ieso.ca/schema\" xmlns:xs=\"http://www.w3.org/2001/XMLSchema\">\n\t<!-- Following stuff is report specific -->\n\t<xs:include schemaLocation=\"Document_r1.xsd\"/>\n\t<xs:element name=\"DocBody\">\n\t\t<xs:annotation>\n\t\t\t<xs:documentation>Document Body</xs:documentation>\n\t\t</xs:annotation>\n\t\t<xs:complexType>\n\t\t\t<xs:sequence>\n\t\t\t\t<xs:element name=\"DeliveryDate\" type=\"xs:date\">\n\t\t\t\t\t<xs:annotation>\n\t\t\t\t\t\t<xs:documentation>The Date for which this predispatch data applies</xs:documentation>\n\t\t\t\t\t</xs:annotation>\n\t\t\t\t</xs:element>\n\t\t\t\t<xs:element name=\"HourlyPriceComponents\" maxOccurs=\"24\">\n\t\t\t\t\t<xs:complexType>\n\t\t\t\t\t\t<xs:sequence>\n\t\t\t\t\t\t\t<xs:element name=\"PricingHour\" type=\"Hour1To24\">\n\t\t\t\t\t\t\t\t<xs:annotation>\n\t\t\t\t\t\t\t\t\t<xs:documentation>The Intertie Pricing Location for which the LMP applies</xs:documentation>\n\t\t\t\t\t\t\t\t</xs:annotation>\n\t\t\t\t\t\t\t</xs:element>\n\t\t\t\t\t\t\t<xs:element name=\"ZonalPrice\" type=\"empty_or_decimal\">\n\t\t\t\t\t\t\t\t<xs:annotation>\n\t\t\t\t\t\t\t\t\t<xs:documentation>LMP and itâs components (Energy Losses, Energy Congestion, External Congestion and Net Interchange Scheduling Limit) </xs:documentation>\n\t\t\t\t\t\t\t\t</xs:annotation>\n\t\t\t\t\t\t\t</xs:element>\n\t\t\t\t\t\t\t<xs:element name=\"LossPriceCapped\" type=\"empty_or_decimal\">\n\t\t\t\t\t\t\t\t<xs:annotation>\n\t\t\t\t\t\t\t\t\t<xs:documentation>LMP and itâs component"
  },
  "zonal_used_tags": {
-  "ZonalPrice": 86
+  "ZonalPrice": 58
  },
  "root_listing_http": 200,
  "root_dirs_total": 140,
@@ -333,32 +333,32 @@
   },
   {
    "url": "https://reports-public.ieso.ca/public/DAHourlyEnergyLMP/PUB_DAHourlyEnergyLMP_2026.csv",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
    "url": "https://reports-public.ieso.ca/public/DAHourlyIntertieLMP/PUB_DAHourlyIntertieLMP_2025.csv",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
    "url": "https://reports-public.ieso.ca/public/DAHourlyIntertieLMP/PUB_DAHourlyIntertieLMP_2026.csv",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
    "url": "https://reports-public.ieso.ca/public/DAHourlyIntertieORLMP/PUB_DAHourlyIntertieORLMP_2025.csv",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
    "url": "https://reports-public.ieso.ca/public/DAHourlyIntertieORLMP/PUB_DAHourlyIntertieORLMP_2026.csv",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
@@ -369,14 +369,14 @@
   },
   {
    "url": "https://reports-public.ieso.ca/public/DAHourlyIntertiePass1LMP/PUB_DAHourlyIntertiePass1LMP_2026.csv",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
    "url": "https://reports-public.ieso.ca/public/DAHourlyIntertiePass1ORLMP/PUB_DAHourlyIntertiePass1ORLMP_2025.csv",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
@@ -411,14 +411,14 @@
   },
   {
    "url": "https://reports-public.ieso.ca/public/DAHourlyZonal/PUB_DAHourlyZonal_2025.csv",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
    "url": "https://reports-public.ieso.ca/public/DAHourlyZonal/PUB_DAHourlyZonal_2026.csv",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
@@ -441,9 +441,9 @@
   },
   {
    "url": "https://reports-public.ieso.ca/public/DemandZonal/PUB_DemandZonal_2026.csv",
-   "http": 200,
-   "len": 585685,
-   "ok": true
+   "http": 0,
+   "len": 96,
+   "ok": false
   },
   {
    "url": "https://reports-public.ieso.ca/public/DispAreaOpResAndEnergyCalled/PUB_DispAreaOpResAndEnergyCalled_2025.csv",
@@ -453,8 +453,8 @@
   },
   {
    "url": "https://reports-public.ieso.ca/public/DispAreaOpResAndEnergyCalled/PUB_DispAreaOpResAndEnergyCalled_2026.csv",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
@@ -465,8 +465,8 @@
   },
   {
    "url": "https://reports-public.ieso.ca/public/DispUnconsHOEP/PUB_DispUnconsHOEP_2026.csv",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
@@ -495,14 +495,14 @@
   },
   {
    "url": "https://reports-public.ieso.ca/public/PredispHourlyEnergyLMP/PUB_PredispHourlyEnergyLMP_2025.csv",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
    "url": "https://reports-public.ieso.ca/public/PredispHourlyEnergyLMP/PUB_PredispHourlyEnergyLMP_2026.csv",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
@@ -561,8 +561,8 @@
   },
   {
    "url": "https://reports-public.ieso.ca/public/PredispHourlyZonal/PUB_PredispHourlyZonal_2026.csv",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
@@ -579,14 +579,14 @@
   },
   {
    "url": "https://reports-public.ieso.ca/public/PredispShadowPrices/PUB_PredispShadowPrices_2025.csv",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
    "url": "https://reports-public.ieso.ca/public/PredispShadowPrices/PUB_PredispShadowPrices_2026.csv",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
@@ -603,14 +603,14 @@
   },
   {
    "url": "https://reports-public.ieso.ca/public/PriceDeltaVirtualTransactionYearly/PUB_PriceDeltaVirtualTransactionYearly_2025.csv",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
    "url": "https://reports-public.ieso.ca/public/PriceDeltaVirtualTransactionYearly/PUB_PriceDeltaVirtualTransactionYearly_2026.csv",
-   "http": 404,
-   "len": 196,
+   "http": 0,
+   "len": 96,
    "ok": false
   },
   {
@@ -680,11 +680,6 @@
    "len": 654029,
    "head": "\\\\Hourly Zonal Demand Report,,,,,,,,,,,,,,\n\\\\Created at 2026-01-31 08:00:18,,,,,,,,,,,,,,\n\\\\For 2025,,,,,,,,,,,,,,\nDate,Hour,Ontario Demand,Northwest,Northeast,Ottawa,East,Toronto,Essa,Bruce,Southwest,Niagara,West,Zone Total,Diff\n2025-01-01,1,13887,588,1319,897,808,4860,995,98,2570,464,1498,14098,21"
   },
-  "DemandZonal_2026": {
-   "url": "https://reports-public.ieso.ca/public/DemandZonal/PUB_DemandZonal_2026.csv",
-   "len": 585685,
-   "head": "\\\\Hourly Zonal Demand Report,,,,,,,,,,,,,,\n\\\\Created at 2026-11-24 08:00:13,,,,,,,,,,,,,,\n\\\\For 2026,,,,,,,,,,,,,,\nDate,Hour,Ontario Demand,Northwest,Northeast,Ottawa,East,Toronto,Essa,Bruce,Southwest,Niagara,West,Zone Total,Diff\n2026-01-01,1,16526,688,1474,1049,1085,5568,1219,96,3000,569,1949,16697"
-  },
   "PriceHOEPPredispOR_2025": {
    "url": "https://reports-public.ieso.ca/public/PriceHOEPPredispOR/PUB_PriceHOEPPredispOR_2025.csv",
    "len": 155593,
@@ -718,7 +713,6 @@
  },
  "backfill_notes": [
   "DemandZonal_2025: 날짜/가격 컬럼 미검출 cols=['Date', 'Hour', 'Ontario Demand', 'Northwest', 'Northeast', 'Ottawa', 'East', 'Toronto']",
-  "DemandZonal_2026: 날짜/가격 컬럼 미검출 cols=['Date', 'Hour', 'Ontario Demand', 'Northwest', 'Northeast', 'Ottawa', 'East', 'Toronto']",
   "PriceNodal_2025: 날짜/가격 컬럼 미검출 cols=['Date', 'Hour', 'Richview', 'Atikokan', 'Pineportage', 'Thunderbay', 'Andrews', 'Canyon']"
  ],
  "ga_struct": {
@@ -799,51 +793,6 @@
  },
  "ga_xsd": {
   "url": "https://reports-public.ieso.ca/docrefs/schema/GlobalAdjustment_r1.xsd",
-  "elements": [
-   {
-    "name": "DocBody",
-    "type": null
-   },
-   {
-    "name": "TradeMonth",
-    "type": "xs:string"
-   },
-   {
-    "name": "GAValues",
-    "type": null
-   },
-   {
-    "name": "FirstEstimateRate",
-    "type": "Money"
-   },
-   {
-    "name": "SecondEstimate",
-    "type": "Money"
-   },
-   {
-    "name": "SecondEstimateRate",
-    "type": "Money"
-   },
-   {
-    "name": "Actual",
-    "type": "Money"
-   },
-   {
-    "name": "ActualRate",
-    "type": "Money"
-   }
-  ],
-  "documentation": [
-   "Document Body",
-   "The Month and Year for which this data applies",
-   "First estimate of GA rate in $/MWh",
-   "Second estimate of GA dollars in M$",
-   "Second estimate of GA rate in $/MWh",
-   "Actual GA dollars in M$",
-   "Actual GA rate in $/MWh",
-   "Money - 2 decimals",
-   "The Hour for which this data applies (1 to 24)"
-  ],
-  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!-- edited with XMLSpy v2007 sp2 (http://www.altova.com) by Fujtsu Canada Inc -->\n<!--   Global Adjustment Report XML Schema   -->\n<xs:schema xmlns=\"http://www.ieso.ca/schema\" xmlns:xs=\"http://www.w3.org/2001/XMLSchema\" targetNamespace=\"http://www.ieso.ca/schema\" elementFormDefault=\"qualified\">\n\t<!--  Following stuff is report specific   -->\n\t<xs:include schemaLocation=\"Document_r1.xsd\"/>\n\t<xs:element name=\"DocBody\">\n\t\t<xs:annotation>\n\t\t\t<xs:documentation>Document Body</xs:documentation>\n\t\t</xs:annotation>\n\t\t<xs:complexType>\n\t\t\t<xs:sequence>\n\t\t\t\t<xs:element name=\"TradeMonth\" type=\"xs:string\">\n\t\t\t\t\t<xs:annotation>\n\t\t\t\t\t\t<xs:documentation>The Month and Year for which this data applies</xs:documentation>\n\t\t\t\t\t</xs:annotation>\n\t\t\t\t</xs:element>\n\t\t\t\t<xs:element name=\"GAValues\">\n\t\t\t\t\t<xs:complexType>\n\t\t\t\t\t\t<xs:sequence>\n\t\t\t\t\t\t\t<xs:element name=\"FirstEstimateRate\" type=\"Money\" minOccurs=\"0\">\n\t\t\t\t\t\t\t\t<xs:annotation>\n\t\t\t\t\t\t\t\t\t<xs:documentation>First estimate of GA rate in $/MWh</xs:documentation>\n\t\t\t\t\t\t\t\t</xs:annotation>\n\t\t\t\t\t\t\t</xs:element>\n\t\t\t\t\t\t\t<xs:element name=\"SecondEstimate\" type=\"Money\" minOccurs=\"0\">\n\t\t\t\t\t\t\t\t<xs:annotation>\n\t\t\t\t\t\t\t\t\t<xs:documentation>Second estimate of GA dollars in M$</xs:documentation>\n\t\t\t\t\t\t\t\t</xs:annotation>\n\t\t\t\t\t\t\t</xs:element>\n\t\t\t\t\t\t\t<xs:element name=\"SecondEstimateRate\" type=\"Money\" minOccurs=\"0\">\n\t\t\t\t\t\t\t\t<xs:annotation>\n\t\t\t\t\t\t\t\t\t<xs:documentation>Second estimate of GA rate in $/MWh</xs:documentation>\n\t\t\t\t\t\t\t\t</x"
+  "http": 0
  }
 }
