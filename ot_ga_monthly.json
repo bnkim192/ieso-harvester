@@ -494,9 +494,17 @@
     "FirstEstimateRate": [
      74.05,
      1
+    ],
+    "SecondEstimate": [
+     532958304.0,
+     1
+    ],
+    "SecondEstimateRate": [
+     56.94,
+     1
     ]
    },
-   "vintage": "2026-11-01"
+   "vintage": "2026-11-30"
   }
  ]
 }
