@@ -21,7 +21,7 @@
     "2026-12"
    ],
    "used_tags": {
-    "ZonalPrice": 76
+    "ZonalPrice": 77
    },
    "components_note": "components = 같은 파일에서 하루 24개로 오는 다른 수치 태그의 월평균(LossPriceCapped·CongestionPriceCapped 등). ZonalPrice가 총액인지 에너지분인지 XSD로 확정할 때 쓴다."
   },
@@ -602,14 +602,14 @@
   },
   {
    "ym": "2026-12",
-   "cad_mwh": 43.58,
-   "days": 15,
+   "cad_mwh": 43.775,
+   "days": 16,
    "components": {
-    "CongestionPriceCapped": -0.1987,
-    "LossPriceCapped": -0.0051,
-    "ZonalPrice": 43.5803
+    "CongestionPriceCapped": -0.1863,
+    "LossPriceCapped": -0.0081,
+    "ZonalPrice": 43.7748
    },
-   "vintage": "2026-12-15"
+   "vintage": "2026-12-16"
   }
  ],
  "series_zonal_backfill": []
