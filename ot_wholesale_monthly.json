@@ -7,10 +7,10 @@
  "regimes": {
   "hoep": {
    "desc": "구 체계 HOEP(단일 온타리오 가격). 2025-05 MRP 개편으로 발행 중단",
-   "months": 88,
+   "months": 60,
    "range": [
-    "2018-01",
-    "2025-04"
+    "2019-01",
+    "2024-12"
    ]
   },
   "zonal": {
@@ -21,7 +21,7 @@
     "2026-12"
    ],
    "used_tags": {
-    "ZonalPrice": 82
+    "ZonalPrice": 20
    },
    "components_note": "components = 같은 파일에서 하루 24개로 오는 다른 수치 태그의 월평균(LossPriceCapped·CongestionPriceCapped 등). ZonalPrice가 총액인지 에너지분인지 XSD로 확정할 때 쓴다."
   },
@@ -29,29 +29,8 @@
    "desc": "개편 후 결손구간(2025-05~)을 연간 CSV(PUB_{폴더}_{연도}.csv)에서 되찾은 계열. DA/RT·총액/에너지분 정의가 미확인이므로 series_zonal 에 병합하지 않는다.",
    "months": 0,
    "range": null,
-   "sources": {
-    "PriceHOEPPredispOR_2025": {
-     "url": "https://reports-public.ieso.ca/public/PriceHOEPPredispOR/PUB_PriceHOEPPredispOR_2025.csv",
-     "rows_all": 2880,
-     "rows_used": 0,
-     "cols": [
-      "Date",
-      "Hour",
-      "HOEP",
-      "Hour 1 Predispatch",
-      "Hour 2 Predispatch",
-      "Hour 3 Predispatch",
-      "OR 10 Min Sync",
-      "OR 10 Min non-sync",
-      "OR 30 Min"
-     ],
-     "value_col": "HOEP",
-     "zone_col": null
-    }
-   },
+   "sources": {},
    "unresolved": [
-    "DemandZonal_2025: 날짜/가격 컬럼 미검출 cols=['Date', 'Hour', 'Ontario Demand', 'Northwest', 'Northeast', 'Ottawa', 'East', 'Toronto']",
-    "DemandZonal_2026: 날짜/가격 컬럼 미검출 cols=['Date', 'Hour', 'Ontario Demand', 'Northwest', 'Northeast', 'Ottawa', 'East', 'Toronto']",
     "PriceNodal_2025: 날짜/가격 컬럼 미검출 cols=['Date', 'Hour', 'Richview', 'Atikokan', 'Pineportage', 'Thunderbay', 'Andrews', 'Canyon']"
    ]
   }
@@ -60,10 +39,14 @@
  "latest": "2026-12",
  "lag_months": 0,
  "gap": {
-  "months": 13,
-  "from": "2025-05",
+  "months": 17,
+  "from": "2025-01",
   "to": "2026-05",
   "missing": [
+   "2025-01",
+   "2025-02",
+   "2025-03",
+   "2025-04",
    "2025-05",
    "2025-06",
    "2025-07",
@@ -82,76 +65,13 @@
   "note": "일별 존가격 롤링 윈도(≈72일) 밖 구간. backfilled 는 연간 CSV로 되찾은 달, missing 은 아직 복구 경로가 없는 달."
  },
  "used_urls": {
-  "2018": "https://reports-public.ieso.ca/public/PriceHOEPPredispOR/PUB_PriceHOEPPredispOR_2018.csv",
   "2019": "https://reports-public.ieso.ca/public/PriceHOEPPredispOR/PUB_PriceHOEPPredispOR_2019.csv",
   "2020": "https://reports-public.ieso.ca/public/PriceHOEPPredispOR/PUB_PriceHOEPPredispOR_2020.csv",
-  "2021": "https://reports-public.ieso.ca/public/PriceHOEPPredispOR/PUB_PriceHOEPPredispOR_2021.csv",
   "2022": "https://reports-public.ieso.ca/public/PriceHOEPPredispOR/PUB_PriceHOEPPredispOR_2022.csv",
   "2023": "https://reports-public.ieso.ca/public/PriceHOEPPredispOR/PUB_PriceHOEPPredispOR_2023.csv",
-  "2024": "https://reports-public.ieso.ca/public/PriceHOEPPredispOR/PUB_PriceHOEPPredispOR_2024.csv",
-  "2025": "https://reports-public.ieso.ca/public/PriceHOEPPredispOR/PUB_PriceHOEPPredispOR_2025.csv"
+  "2024": "https://reports-public.ieso.ca/public/PriceHOEPPredispOR/PUB_PriceHOEPPredispOR_2024.csv"
  },
  "series": [
-  {
-   "ym": "2018-01",
-   "cad_mwh": 30.325,
-   "n": 744
-  },
-  {
-   "ym": "2018-02",
-   "cad_mwh": 18.006,
-   "n": 672
-  },
-  {
-   "ym": "2018-03",
-   "cad_mwh": 16.496,
-   "n": 744
-  },
-  {
-   "ym": "2018-04",
-   "cad_mwh": 28.557,
-   "n": 720
-  },
-  {
-   "ym": "2018-05",
-   "cad_mwh": 11.539,
-   "n": 744
-  },
-  {
-   "ym": "2018-06",
-   "cad_mwh": 16.733,
-   "n": 720
-  },
-  {
-   "ym": "2018-07",
-   "cad_mwh": 28.597,
-   "n": 744
-  },
-  {
-   "ym": "2018-08",
-   "cad_mwh": 28.919,
-   "n": 744
-  },
-  {
-   "ym": "2018-09",
-   "cad_mwh": 26.926,
-   "n": 720
-  },
-  {
-   "ym": "2018-10",
-   "cad_mwh": 12.778,
-   "n": 744
-  },
-  {
-   "ym": "2018-11",
-   "cad_mwh": 23.619,
-   "n": 720
-  },
-  {
-   "ym": "2018-12",
-   "cad_mwh": 26.605,
-   "n": 744
-  },
   {
    "ym": "2019-01",
    "cad_mwh": 26.363,
@@ -270,66 +190,6 @@
   {
    "ym": "2020-12",
    "cad_mwh": 15.162,
-   "n": 744
-  },
-  {
-   "ym": "2021-01",
-   "cad_mwh": 16.864,
-   "n": 744
-  },
-  {
-   "ym": "2021-02",
-   "cad_mwh": 32.52,
-   "n": 672
-  },
-  {
-   "ym": "2021-03",
-   "cad_mwh": 17.069,
-   "n": 744
-  },
-  {
-   "ym": "2021-04",
-   "cad_mwh": 8.523,
-   "n": 720
-  },
-  {
-   "ym": "2021-05",
-   "cad_mwh": 13.566,
-   "n": 744
-  },
-  {
-   "ym": "2021-06",
-   "cad_mwh": 24.418,
-   "n": 720
-  },
-  {
-   "ym": "2021-07",
-   "cad_mwh": 26.084,
-   "n": 744
-  },
-  {
-   "ym": "2021-08",
-   "cad_mwh": 40.481,
-   "n": 744
-  },
-  {
-   "ym": "2021-09",
-   "cad_mwh": 29.243,
-   "n": 720
-  },
-  {
-   "ym": "2021-10",
-   "cad_mwh": 38.612,
-   "n": 744
-  },
-  {
-   "ym": "2021-11",
-   "cad_mwh": 39.359,
-   "n": 720
-  },
-  {
-   "ym": "2021-12",
-   "cad_mwh": 34.615,
    "n": 744
   },
   {
@@ -511,26 +371,6 @@
    "ym": "2024-12",
    "cad_mwh": 38.428,
    "n": 744
-  },
-  {
-   "ym": "2025-01",
-   "cad_mwh": 65.985,
-   "n": 744
-  },
-  {
-   "ym": "2025-02",
-   "cad_mwh": 76.679,
-   "n": 672
-  },
-  {
-   "ym": "2025-03",
-   "cad_mwh": 47.442,
-   "n": 744
-  },
-  {
-   "ym": "2025-04",
-   "cad_mwh": 39.181,
-   "n": 720
   }
  ],
  "series_zonal": [
